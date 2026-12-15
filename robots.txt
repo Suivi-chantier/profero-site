@@ -5,3 +5,4 @@ Allow: /
 Allow: /assets/
 
 Sitemap: https://www.groupe-profero.com/sitemap.xml
+Sitemap: https://www.groupe-profero.com/actualites/sitemap.xml
