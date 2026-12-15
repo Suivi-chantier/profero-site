@@ -1,4 +1,10 @@
 {
+  "rewrites": [
+    { "source": "/actualites/sitemap.xml", "destination": "/api/actualites?sitemap=1" },
+    { "source": "/actualites", "destination": "/api/actualites" },
+    { "source": "/actualites/", "destination": "/api/actualites" },
+    { "source": "/actualites/:article", "destination": "/api/actualites?article=:article" }
+  ],
   "headers": [
     {
       "source": "/assets/images/(.*)",
