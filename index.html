@@ -1857,8 +1857,16 @@
     /* Le libellé « Investir en France » est plus long que l'ancien « Projets » :
        on resserre légèrement l'inter-lien juste au-dessus du point de bascule
        du menu burger pour que le bouton reste dans la pilule de navigation. */
-    @media (min-width: 1121px) and (max-width: 1160px) {
-      .nav-links { gap: 15px; }
+    /* Sept liens depuis l'ajout de « Actualités » (15/12/2026) : inter-lien et
+       espacement des lettres resserrés pour que le bouton « Étudier mon projet »
+       reste dans la pilule de navigation à toutes les largeurs d'ordinateur. */
+    @media (min-width: 1121px) {
+      .nav-links { gap: 14px; }
+      .nav-links a { letter-spacing: .06em; }
+    }
+    @media (min-width: 1121px) and (max-width: 1200px) {
+      .nav-links { gap: 11px; }
+      .nav-links a { font-size: .7rem; letter-spacing: .04em; }
     }
 
     @media (max-width: 720px) {
